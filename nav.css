@@ -32,6 +32,17 @@
     line-height: 1;
 }
 
+/* Keep the mobile menu control visible even when the Boxicons CDN font fails. */
+#menu-icon .bx-menu::before {
+    content: "☰";
+    font-family: Arial, sans-serif;
+}
+
+#menu-icon .bx-x::before {
+    content: "×";
+    font-family: Arial, sans-serif;
+}
+
 section[id] {
     scroll-margin-top: 9rem;
 }
