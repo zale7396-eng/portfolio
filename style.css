@@ -99,7 +99,7 @@ span {
 
 section {
     min-height: 100vh;
-    padding: 10rem 15%;
+    padding: 6rem 15%;
 }
 
 .home {
@@ -249,7 +249,7 @@ section {
 .heading {
     text-align: center;
     font-size: 7rem;
-    margin: 5rem 0;
+    margin: 3rem 0 5rem;
 }
 
 .services {
