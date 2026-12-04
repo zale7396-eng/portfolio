@@ -14,8 +14,8 @@ if (menuButton && navbar && menuIcon) {
         menuIcon.classList.toggle('bx-x', isOpen);
     };
 
-    // Show the navigation panel automatically on mobile/tablet; keep desktop closed.
-    setMenuOpen(window.innerWidth <= 1285);
+    // Keep the menu closed until the menu icon is clicked.
+    setMenuOpen(false);
 
     menuButton.addEventListener('click', () => {
         setMenuOpen(menuButton.getAttribute('aria-expanded') !== 'true');
@@ -32,9 +32,5 @@ if (menuButton && navbar && menuIcon) {
             setMenuOpen(false);
             menuButton.focus();
         }
-    });
-
-    window.addEventListener('resize', () => {
-        setMenuOpen(window.innerWidth <= 1285);
     });
 }
